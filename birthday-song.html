@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎵 Birthday Song for Eman Mano 🎵</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&amp;display=swap');
+        body {
+            font-family: 'Dancing Script', cursive;
+background: linear-gradient(135deg, #ffedd5, #fed7aa, #fdba74);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+overflow: auto;
+            position: relative;
+            color: white;
+        }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .music-container {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(20px);
+            border-radius: 30px;
+            padding: 40px;
+            max-width: 600px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 25px 75px rgba(0,0,0,0.3);
+            border: 2px solid rgba(255,255,255,0.2);
+        }
+        .title {
+            font-size: clamp(2.5em, 8vw, 4.5em);
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.5);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+        @keyframes glow {
+            from { text-shadow: 3px 3px 10px rgba(0,0,0,0.5), 0 0 20px rgba(255,255,255,0.5); }
+            to { text-shadow: 3px 3px 20px rgba(0,0,0,0.7), 0 0 40px rgba(255,255,255,0.8); }
+        }
+        .song-player {
+            margin: 30px 0;
+        }
+        .play-btn {
+            background: linear-gradient(45deg, #ff6b6b, #feca57);
+            border: none;
+            border-radius: 50%;
+            width: clamp(80px, 20vw, 120px);
+            height: clamp(80px, 20vw, 120px);
+            font-size: clamp(1.5em, 6vw, 2.5em);
+            cursor: pointer;
+            box-shadow: 0 15px 35px rgba(255,107,107,0.5);
+            transition: all 0.3s;
+            color: white;
+            font-weight: bold;
+        }
+        .play-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 20px 45px rgba(255,107,107,0.7);
+        }
+        .play-btn.playing {
+            background: linear-gradient(45deg, #00b894, #00cec9);
+        }
+        .lyrics-container {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 25px;
+            margin: 20px 0;
+            max-height: 300px;
+            overflow-y: auto;
+            border: 1px solid rgba(255,255,255,0.2);
+            scrollbar-width: thin;
+            scrollbar-color: rgba(255,255,255,0.3) transparent;
+        }
+        .lyrics-container::-webkit-scrollbar {
+            width: 8px;
+        }
+        .lyrics-container::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .lyrics-container::-webkit-scrollbar-thumb {
+            background: rgba(255,255,255,0.3);
+            border-radius: 4px;
+        }
+        .lyrics-line {
+            font-size: clamp(1.2em, 4vw, 1.8em);
+            margin: 15px 0;
+            opacity: 0.7;
+            transition: all 0.3s;
+            line-height: 1.4;
+        }
+        .lyrics-line.active {
+            opacity: 1;
+            transform: scale(1.05);
+            font-size: clamp(1.3em, 4.5vw, 2em);
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+        }
+        .back-btn {
+            background: linear-gradient(45deg, #6c5ce7, #a29bfe);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-size: 1.3em;
+            cursor: pointer;
+            margin-top: 25px;
+            box-shadow: 0 10px 30px rgba(108,92,231,0.4);
+            transition: all 0.3s;
+            font-family: inherit;
+            font-weight: bold;
+        }
+        .back-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(108,92,231,0.6);
+        }
+        .cake-decoration {
+            font-size: 4em;
+            margin: 20px 0;
+            animation: wiggle 2s ease-in-out infinite;
+        }
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(-5deg); }
+            50% { transform: rotate(5deg); }
+        }
+        @media (max-width: 480px) {
+            .music-container { padding: 25px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="music-container">
+Happy Birthday 🎵
+        <div class="cake-decoration">🎂🎶🥳</div>
+        
+        <div class="song-player">
+            <h3>Happy Birthday, <strong id="username-display">Eman Mano</strong>! 🎉</h3>
+            <button class="play-btn" id="playBtn">▶️ Play</button>
+            <audio id="birthdaySong" loop>
+<source src="https://www.learningcontainer.com/wp-content/uploads/2020/02/Kalimba.mp3" type="audio/mp3">
+                <source src="https://file-examples.com/storage/fea4e4c7f36bf1188f4b66b/2017/11/file_example_MP3_700KB.mp3" type="audio/mp3">
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3" type="audio/mp3">
+                <source src="data:audio/wav;base64,UklGRpZACABXQVZFZm10IBAAAAABAAEGQ..." type="audio/wav">
+                <!-- Fallback song -->
+                <source src="data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJzrZ9b3Za4k2LTl2vZ5M9bNYmHY9s9gYqFbF1fdJzrZ" type="audio/wav">
+            </audio>
+        </div>
+        
+        <div class="lyrics-container">
+            <div class="lyrics-line" data-line="0">🎵 Happy Birthday to you 🎵</div>
+            <div class="lyrics-line" data-line="1">🎵 Happy Birthday to you 🎵</div>
+            <div class="lyrics-line" data-line="2">🎵 Happy Birthday dear Eman 🎵</div>
+            <div class="lyrics-line" data-line="3">🎵 Happy Birthday to you! 🎵</div>
+            <div class="lyrics-line" data-line="4">🌟 From Hoorab & Developer 🌟</div>
+            <div class="lyrics-line" data-line="5">💖 Special wishes for you! 💖</div>
+        </div>
+        
+<button class="back-btn" onclick="location.href='birthday-page.html'">← Back to Birthday 🎂</button>
+    </div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const username = urlParams.get('user') || 'Eman Mano';
+        document.getElementById('username-display').textContent = username;
+        
+        const song = document.getElementById('birthdaySong');
+        const playBtn = document.getElementById('playBtn');
+        const lyricsLines = document.querySelectorAll('.lyrics-line');
+        let currentLine = 0;
+        let animationInterval;
+        
+        playBtn.addEventListener('click', () => {
+            if (song.paused) {
+                song.currentTime = 0;
+                song.play();
+                playBtn.textContent = '⏸️ Pause';
+                playBtn.classList.add('playing');
+                highlightLyrics();
+            } else {
+                song.pause();
+                playBtn.textContent = '▶️ Play';
+                playBtn.classList.remove('playing');
+                clearInterval(animationInterval);
+            }
+        });
+        
+        song.addEventListener('timeupdate', () => {
+            if (!animationInterval) {
+                highlightLyrics();
+            }
+        });
+        
+        function highlightLyrics() {
+            lyricsLines.forEach(line => line.classList.remove('active'));
+            if (currentLine < lyricsLines.length) {
+                lyricsLines[currentLine].classList.add('active');
+                currentLine++;
+            }
+        }
+        
+        song.addEventListener('ended', () => {
+            playBtn.textContent = '▶️ Play';
+            playBtn.classList.remove('playing');
+            currentLine = 0;
+            lyricsLines.forEach(line => line.classList.remove('active'));
+        });
+    </script>
+</body>
+</html>
+
