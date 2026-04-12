@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 Birthday Cake for Eman Mano 🎂</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap');
+        body {
+            font-family: 'Dancing Script', cursive;
+background: linear-gradient(135deg, #ffedd5, #fed7aa, #fdba74);
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow-y: auto;
+        }
+        .cake-container {
+            background: rgba(255,255,255,0.95);
+            border-radius: 30px;
+            padding: 40px;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+            position: relative;
+        }
+        .cake-img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(255,105,180,0.4);
+            margin-bottom: 30px;
+        }
+        h1 {
+            font-size: clamp(2.5em, 8vw, 4em);
+            color: #e74c3c;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+        }
+        .wish {
+            font-size: clamp(1.3em, 5vw, 2em);
+            color: #8e44ad;
+            margin: 15px 0;
+            line-height: 1.4;
+            padding: 15px;
+            background: rgba(255,182,193,0.3);
+            border-radius: 15px;
+            border-left: 5px solid #ff69b4;
+        }
+        .back-btn {
+            background: linear-gradient(45deg, #e74c3c, #c0392b);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-size: 1.5em;
+            cursor: pointer;
+            margin-top: 30px;
+            box-shadow: 0 10px 25px rgba(231,76,60,0.4);
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+        .back-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 35px rgba(231,76,60,0.5);
+        }
+        .cake-emojis {
+            font-size: 5em;
+            margin: 20px 0;
+            animation: wiggle 2s infinite;
+        }
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(-5deg); }
+            50% { transform: rotate(5deg); }
+        }
+        @media (max-width: 480px) {
+            .cake-container { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="cake-container">
+        <h1>🎂 Birthday Cake for Eman Mano 🎂</h1>
+        <img src="ChatGPT Image Apr 12, 2026, 08_54_22 PM.png" alt="Birthday Cake" class="cake-img">
+        <div class="cake-emojis">🍰🎂🍰🎂🍰</div>
+        
+        <div class="wish">
+            Happy Birthday Eman Mano! 🎉 May your day be as sweet as this cake! 💖
+        </div>
+        <div class="wish">
+            Wishing you joy, love, and amazing memories on 13th April! 🥳✨
+        </div>
+        <div class="wish">
+            From Hoorab & Developer - You make every celebration special! 🎈🥂
+        </div>
+        
+        <button class="back-btn" onclick="location.href='birthday-page.html'">← Back to Party</button>
+    </div>
+</body>
+</html>
