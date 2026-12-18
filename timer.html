@@ -8,7 +8,8 @@
         @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&amp;display=swap');
         body {
             font-family: 'Dancing Script', cursive;
-background: linear-gradient(135deg, #ffedd5, #fed7aa, #fdba74);
+            color: #831843;
+            background: linear-gradient(135deg, #fff1f2 0%, #fce7f3 50%, #fbcfe8 100%);
             min-height: 100vh;
             display: flex;
             flex-direction: column;
@@ -22,21 +23,21 @@ background: linear-gradient(135deg, #ffedd5, #fed7aa, #fdba74);
             position: absolute;
             width: 10px;
             height: 10px;
-            background: #ff1493;
+            background: #db2777;
             animation: confetti-fall 3s linear infinite;
         }
-        .confetti:nth-child(2) { left: 10%; background: #ffc0cb; animation-delay: 0.5s; }
-        .confetti:nth-child(3) { left: 20%; background: #ff69b4; animation-delay: 1s; }
-        .confetti:nth-child(4) { left: 30%; background: #dda0dd; animation-delay: 1.5s; }
-        .confetti:nth-child(5) { left: 40%; background: #ffb6c1; animation-delay: 2s; }
+        .confetti:nth-child(2) { left: 10%; background: #f9a8d4; animation-delay: 0.5s; }
+        .confetti:nth-child(3) { left: 20%; background: #f472b6; animation-delay: 1s; }
+        .confetti:nth-child(4) { left: 30%; background: #ec4899; animation-delay: 1.5s; }
+        .confetti:nth-child(5) { left: 40%; background: #fbcfe8; animation-delay: 2s; }
         @keyframes confetti-fall {
             0% { transform: translateY(-100vh) rotate(0deg); opacity: 1; }
             100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
         }
         h1 {
             font-size: 3.5em;
-            color: #ff1493;
-            text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+            color: #9d174d;
+            text-shadow: 3px 3px 6px rgba(190,24,93,0.2);
             margin-bottom: 20px;
             animation: bounce 2s infinite;
         }
@@ -47,13 +48,14 @@ background: linear-gradient(135deg, #ffedd5, #fed7aa, #fdba74);
         }
         #timer {
             font-size: 3em;
-            color: #c71585;
+            color: #9d174d;
             text-align: center;
             margin-bottom: 30px;
-            background: rgba(255,255,255,0.9);
+            background: rgba(255,255,255,0.94);
+            border: 1px solid rgba(219,39,119,0.2);
             padding: 20px;
             border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            box-shadow: 0 10px 30px rgba(190,24,93,0.22);
             animation: pulse 1.5s infinite;
         }
         @keyframes pulse {
@@ -64,7 +66,7 @@ background: linear-gradient(135deg, #ffedd5, #fed7aa, #fdba74);
         .message {
             font-size: 2em;
             text-align: center;
-            color: #ff69b4;
+            color: #9d174d;
             margin-bottom: 40px;
         }
         .cake {
@@ -76,7 +78,7 @@ background: linear-gradient(135deg, #ffedd5, #fed7aa, #fdba74);
             to { transform: rotate(5deg); }
         }
         .done {
-            color: #32cd32;
+            color: #9d174d;
             font-size: 4em;
             animation: celebrate 1s infinite;
         }
