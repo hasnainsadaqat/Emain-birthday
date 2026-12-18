@@ -8,7 +8,7 @@
         @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&amp;display=swap');
         body {
             font-family: 'Dancing Script', cursive;
-            background: linear-gradient(135deg, #fff1f2 0%, #fce7f3 50%, #fbcfe8 100%);
+            background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 50%, #bfdbfe 100%);
             background-size: 400% 400%;
             animation: gradientShift 15s ease infinite;
             min-height: 100vh;
@@ -19,7 +19,7 @@
             margin: 0;
 overflow: auto;
             position: relative;
-            color: #831843;
+            color: #1e3a8a;
         }
         @keyframes gradientShift {
             0% { background-position: 0% 50%; }
@@ -34,42 +34,42 @@ overflow: auto;
             max-width: 600px;
             width: 90%;
             text-align: center;
-            box-shadow: 0 25px 75px rgba(190,24,93,0.22);
-            border: 2px solid rgba(219,39,119,0.25);
+            box-shadow: 0 25px 75px rgba(30,64,175,0.22);
+            border: 2px solid rgba(37,99,235,0.25);
         }
         .title {
             font-size: clamp(2.5em, 8vw, 4.5em);
             margin-bottom: 20px;
-            color: #9d174d;
-            text-shadow: 3px 3px 10px rgba(190,24,93,0.2);
+            color: #1e40af;
+            text-shadow: 3px 3px 10px rgba(30,64,175,0.2);
             animation: glow 2s ease-in-out infinite alternate;
         }
         @keyframes glow {
-            from { text-shadow: 3px 3px 10px rgba(190,24,93,0.2), 0 0 20px rgba(244,114,182,0.35); }
-            to { text-shadow: 3px 3px 20px rgba(190,24,93,0.28), 0 0 40px rgba(219,39,119,0.45); }
+            from { text-shadow: 3px 3px 10px rgba(30,64,175,0.2), 0 0 20px rgba(96,165,250,0.35); }
+            to { text-shadow: 3px 3px 20px rgba(30,64,175,0.28), 0 0 40px rgba(37,99,235,0.45); }
         }
         .song-player {
             margin: 30px 0;
         }
         .play-btn {
-            background: linear-gradient(45deg, #db2777, #be185d);
+            background: linear-gradient(45deg, #2563eb, #1d4ed8);
             border: none;
             border-radius: 50%;
             width: clamp(80px, 20vw, 120px);
             height: clamp(80px, 20vw, 120px);
             font-size: clamp(1.5em, 6vw, 2.5em);
             cursor: pointer;
-            box-shadow: 0 15px 35px rgba(190,24,93,0.35);
+            box-shadow: 0 15px 35px rgba(30,64,175,0.35);
             transition: all 0.3s;
             color: white;
             font-weight: bold;
         }
         .play-btn:hover {
             transform: scale(1.1);
-            box-shadow: 0 20px 45px rgba(190,24,93,0.45);
+            box-shadow: 0 20px 45px rgba(30,64,175,0.45);
         }
         .play-btn.playing {
-            background: linear-gradient(45deg, #be185d, #831843);
+            background: linear-gradient(45deg, #1d4ed8, #1e3a8a);
         }
         .lyrics-container {
             background: rgba(255,255,255,0.55);
@@ -79,9 +79,9 @@ overflow: auto;
             margin: 20px 0;
             max-height: 300px;
             overflow-y: auto;
-            border: 1px solid rgba(219,39,119,0.2);
+            border: 1px solid rgba(37,99,235,0.2);
             scrollbar-width: thin;
-            scrollbar-color: rgba(219,39,119,0.35) transparent;
+            scrollbar-color: rgba(37,99,235,0.35) transparent;
         }
         .lyrics-container::-webkit-scrollbar {
             width: 8px;
@@ -90,7 +90,7 @@ overflow: auto;
             background: transparent;
         }
         .lyrics-container::-webkit-scrollbar-thumb {
-            background: rgba(219,39,119,0.35);
+            background: rgba(37,99,235,0.35);
             border-radius: 4px;
         }
         .lyrics-line {
@@ -104,10 +104,10 @@ overflow: auto;
             opacity: 1;
             transform: scale(1.05);
             font-size: clamp(1.3em, 4.5vw, 2em);
-            text-shadow: 2px 2px 8px rgba(190,24,93,0.2);
+            text-shadow: 2px 2px 8px rgba(30,64,175,0.2);
         }
         .back-btn {
-            background: linear-gradient(45deg, #db2777, #be185d);
+            background: linear-gradient(45deg, #2563eb, #1d4ed8);
             color: white;
             border: none;
             padding: 15px 30px;
@@ -115,14 +115,14 @@ overflow: auto;
             font-size: 1.3em;
             cursor: pointer;
             margin-top: 25px;
-            box-shadow: 0 10px 30px rgba(190,24,93,0.3);
+            box-shadow: 0 10px 30px rgba(30,64,175,0.3);
             transition: all 0.3s;
             font-family: inherit;
             font-weight: bold;
         }
         .back-btn:hover {
             transform: translateY(-3px);
-            box-shadow: 0 15px 40px rgba(190,24,93,0.4);
+            box-shadow: 0 15px 40px rgba(30,64,175,0.4);
         }
         .cake-decoration {
             font-size: 4em;

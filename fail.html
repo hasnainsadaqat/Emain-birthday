@@ -8,7 +8,7 @@
         @import url('https://fonts.googleapis.com/css2?family=Creepster&amp;display=swap');
         body {
             font-family: 'Creepster', cursive;
-            background: linear-gradient(135deg, #fff1f2 0%, #fce7f3 50%, #fbcfe8 100%);
+            background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 50%, #bfdbfe 100%);
             background-size: 400% 400%;
             animation: gradientShift 3s ease infinite;
             min-height: 100vh;
@@ -17,7 +17,7 @@
             justify-content: center;
             align-items: center;
             margin: 0;
-            color: #831843;
+            color: #1e3a8a;
             overflow: hidden;
         }
         @keyframes gradientShift {
@@ -51,12 +51,12 @@
         .glitch::before {
             animation: glitchTop 1s infinite;
             clip-path: polygon(0 0, 100% 0, 100% 33%, 0 33%);
-            color: #db2777;
+            color: #2563eb;
         }
         .glitch::after {
             animation: glitchBottom 1.5s infinite;
             clip-path: polygon(0 67%, 100% 67%, 100% 100%, 0 100%);
-            color: #9d174d;
+            color: #1e40af;
         }
         @keyframes glitchTop {
             0%, 100% { transform: translate(0); }
@@ -89,7 +89,7 @@
             line-height: 1.4;
             padding: 20px;
             background: rgba(255,255,255,0.78);
-            border: 1px solid rgba(219,39,119,0.25);
+            border: 1px solid rgba(37,99,235,0.25);
             border-radius: 10px;
             max-width: 600px;
             animation: shake 0.5s infinite;
@@ -102,7 +102,7 @@
         .back-btn {
             margin-top: 30px;
             padding: 10px 20px;
-            background: linear-gradient(45deg, #db2777, #be185d);
+            background: linear-gradient(45deg, #2563eb, #1d4ed8);
             color: white;
             border: none;
             border-radius: 5px;
@@ -112,9 +112,9 @@
             animation: pulse 2s infinite;
         }
         @keyframes pulse {
-            0% { box-shadow: 0 0 0 0 rgba(219,39,119,0.55); }
-            70% { box-shadow: 0 0 0 10px rgba(219,39,119,0); }
-            100% { box-shadow: 0 0 0 0 rgba(219,39,119,0); }
+            0% { box-shadow: 0 0 0 0 rgba(37,99,235,0.55); }
+            70% { box-shadow: 0 0 0 10px rgba(37,99,235,0); }
+            100% { box-shadow: 0 0 0 0 rgba(37,99,235,0); }
         }
     </style>
 </head>
